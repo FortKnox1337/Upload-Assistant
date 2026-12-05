@@ -133,6 +133,7 @@ class YUSCENE(UNIT3D):
             "WEBRIP": "5",
             "HDTV": "6",
             "ENCODE": "3",
+            "DVDRIP": "3",
             "MP3": "9",
             "FLAC": "16",
             "M4B": "23",
